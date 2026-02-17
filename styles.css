@@ -1,0 +1,27 @@
+/* This stylesheet is loaded when Sabaki starts up. */
+/* small hoshi */
+.shudan-hoshi {
+    r: .05em;
+}
+
+/* stone drop animation */
+.shudan-shadow.shudan-sign_1,
+.shudan-stone-image.shudan-stone-image.shudan-sign_1 {
+    animation-name: stone-drop-black;
+    animation-duration: 0.3s;
+    animation-timing-function: ease-in;
+}
+
+.shudan-shadow.shudan-sign_-1,
+.shudan-stone-image.shudan-stone-image.shudan-sign_-1 {
+    animation-name: stone-drop-white;
+    animation-duration: 0.3s;
+    animation-timing-function: ease-in;
+}
+
+/* marks animation */
+.shudan-marker {
+    animation-name: marker-wait;
+    animation-duration: 0.5s;
+    animation-timing-function: step-end;
+}
